@@ -2,7 +2,7 @@
 
 <div align="center">
   
-  ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,18&height=180&section=header&text=Full%20Stack%20Developer&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38)
+  ![Header](https://capsule-render.vercel.app/api?type=waving&color=D77FB3&height=180&section=header&text=Full%20Stack%20Developer&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38)
   
 
 
@@ -35,10 +35,10 @@ Full Stack Developer based in Cairo 🇪🇬, working mainly with **ASP.NET Core
 ## 🌟 Featured Projects
 
 ### 🚗 AUTORIA
-**ASP.NET Core | Angular** • Automotive services platform for Egypt, featuring pickup requests, QR codes, email verification, and password reset
+**ASP.NET Core | React** • Automotive services platform for Egypt, booking feature, spare parts reservation 
 
 ### 🍬 Candy Cove
-**Laravel** • Candy shop web app with a purple and pink storefront, product browsing, cart, and wishlist
+**Laravel** • Candy shop web app with product browsing, cart, and wishlist
 
 ### 🏢 Organization Management System
 **ASP.NET Core MVC** • Employee and department administration platform with role-based access
@@ -64,6 +64,6 @@ Full Stack Developer based in Cairo 🇪🇬, working mainly with **ASP.NET Core
   
   ![Profile Views](https://komarev.com/ghpvc/?username=Janah-3&color=D77FB3&style=for-the-badge)
   
-  ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,18&height=100&section=footer)
+  ![Footer](https://capsule-render.vercel.app/api?type=waving&color=D77FB3&height=100&section=footer)
 
 </div>
